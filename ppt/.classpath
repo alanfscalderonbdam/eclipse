@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-25">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/com.ibm.icu_79.1.0.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/com.ibm.icu_79.1.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/jakarta.annotation-api_3.0.0.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/jakarta.annotation-api_3.0.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.core.commands_3.13.100.v20260902-1129.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.core.commands_3.13.100.v20260902-1129.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.core.runtime_3.35.100.v20261023-0640.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.core.runtime_3.35.100.v20261023-0640.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.e4.ui.di_1.5.800.v20260928-1337.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.e4.ui.di_1.5.800.v20260928-1337.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.equinox.common_3.21.100.v20260829-1451.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.equinox.common_3.21.100.v20260829-1451.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.equinox.registry_3.12.700.v20261023-0641.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.equinox.registry_3.12.700.v20261023-0641.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.jface_3.41.0.v20261104-1024.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.jface_3.41.0.v20261104-1024.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.jface.text_3.32.0.v20261121-1804.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.jface.text_3.32.0.v20261121-1804.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.osgi_3.25.0.v20261008-2211.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.osgi_3.25.0.v20261008-2211.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.swt.win32.win32.x86_64_3.136.0.v20261118-0924.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.swt.win32.win32.x86_64_3.136.0.v20261118-0924.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.text_3.14.900.v20261012-1310.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.text_3.14.900.v20261012-1310.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.ui.forms_3.14.300.v20261104-1024.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.ui.forms_3.14.300.v20261104-1024.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Alan/.p2/pool/plugins/org.eclipse.ui.workbench_3.141.0.v20261104-1024.jar" sourcepath="C:/Users/Alan/.p2/pool/plugins/org.eclipse.ui.workbench_3.141.0.v20261104-1024.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

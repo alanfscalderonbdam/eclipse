@@ -79,7 +79,7 @@ public class JankenPon extends JFrame {
 		contentPane.add(tijerasButton);
 		
 		// win lose draw 
-		JLabel resultLabel = new JLabel("...");
+		JLabel resultLabel = new JLabel("resultado");
 		resultLabel.setFont(new Font("Comic Sans MS", Font.PLAIN, 24));
 		resultLabel.setHorizontalAlignment(SwingConstants.CENTER);
 		resultLabel.setBounds(323, 239, 85, 36);

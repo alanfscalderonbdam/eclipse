@@ -84,6 +84,7 @@ public class JankenPon extends JFrame {
 		VS.setBounds(329, 269, 85, 36);
 		contentPane.add(VS);
 		
+		// botones
 		JButton piedraButton = new JButton("PIEDRA");
 		piedraButton.setBackground(Color.RED);
 		piedraButton.setFont(new Font("Comic Sans MS", Font.BOLD, 32));
